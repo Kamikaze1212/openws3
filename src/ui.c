@@ -70,8 +70,8 @@ void ui_splash(void)
     lcd_fill(0, 0, LCD_PX_W, LCD_PX_H, th(R_BG));
     lcd_fill(0, 14, LCD_PX_W, 3, th(R_BAD));
     lcd_fill(0, 63, LCD_PX_W, 3, th(R_BAD));
-    centered(24, "OPENWS3", 2, 2, th(R_TEXT), th(R_BG));
-    centered(44, "OPEN FW FOR WHOOPSTOR V3", 1, 1, th(R_INFO), th(R_BG));
+    centered(24, "Kamikaze", 2, 2, th(R_TEXT), th(R_BG));
+    centered(44, "Custom Battery Firmware", 1, 1, th(R_INFO), th(R_BG));
     centered(54, "V" STR(FW_MAJOR) "." STR(FW_MINOR) FW_STAGE " " FW_BUILD_STR, 1, 1, th(R_DIM), th(R_BG));
 }
 
