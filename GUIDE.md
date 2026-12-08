@@ -48,7 +48,7 @@ The unit shows its logo and beeps twice, then the main screen. It needs an input
 
 <img src="docs/screens/main_idle.png" width="480">
 
-**Top row, three boxes**
+**Top row, tthree boxes**
 
 | Box | Shows |
 |---|---|
